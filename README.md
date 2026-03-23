@@ -1,4 +1,4 @@
-# Email Checker - Python Application
+# Smart Email Validator: Parsing & Cleaning User Input - Python Application
 A Python application that takes a list of emails, fixes mistakes and then prints out a list of checked and formatted valid emails.
 
 The validation of emails follows a particular specification that has to be met perfectly.
